@@ -8,4 +8,9 @@ public class Food extends MenuItem{
     public boolean getIsVeg(){
         return this.isVeg;
     }
+
+    public String getDetails() {
+        return getSpiceLevel() + " " + super.getName() + (getIsVeg() ? " (Veg)" : " (Non-Veg)");
+    }
 }
+

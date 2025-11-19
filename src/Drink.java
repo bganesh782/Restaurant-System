@@ -10,4 +10,7 @@ public class Drink extends MenuItem {
             return this.isAlcoholic;
         }
 
+    public String getDetails() {
+        return getSize() + " " + super.getName() + (isAlcoholic ? " (Alcoholic)" : " (Non-Alcoholic)");
+    }
 }
